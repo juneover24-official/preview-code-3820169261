@@ -1,7 +1,7 @@
 {
   "qq_number": "3820169261",
   "group_number": "1015547347",
-  "updated_at": "2026-11-30T11:42:57+00:00",
+  "updated_at": "2026-12-03T11:34:15+00:00",
   "skins": [
     {
       "name": "婷の永469",
@@ -2572,6 +2572,13 @@
       "thumb": "婷の永580.bdi_py_26_light_thumb.png",
       "full": "婷の永580.bdi_py_26_light_thumb.png",
       "file_id": "6dcf21228ce12f0bd51ac1fdb13879f6"
+    },
+    {
+      "name": "婷の永577",
+      "file": "婷の永577.bdi",
+      "thumb": "婷の永577.bdi_py_26_light_thumb.png",
+      "full": "婷の永577.bdi_py_26_light_thumb.png",
+      "file_id": "d35f69b32b62e86f19b0a68a77b00615"
     }
   ]
 }
